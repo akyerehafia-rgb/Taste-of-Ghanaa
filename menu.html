@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taste of Ghana | Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Our Menu</h1>
+        <p>Explore our delicious Ghanaian meals.</p>
+    </header>
+
+    <nav>
+        <button class="menu-toggle" type="button"
+            aria-expanded="false" aria-controls="nav-links">
+            ☰ Menu
+        </button>
+
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Our Delicious Meals</h2>
+
+            <ul class="food-gallery">
+                <li>
+                    <img src="images/jollof.png" alt="Ghanaian jollof rice">
+                    <h3>Jollof Rice</h3>
+                    <p>GH₵50</p>
+                </li>
+
+                <li>
+                    <img src="images/waakye.webp" alt="Ghanaian waakye">
+                    <h3>Waakye</h3>
+                    <p>GH₵40</p>
+                </li>
+
+                <li>
+                    <img src="images/banku.webp" alt="Banku served with tilapia">
+                    <h3>Banku and Tilapia</h3>
+                    <p>GH₵80</p>
+                </li>
+
+                <li>
+                    <img src="images/fufu.webp" alt="Fufu served with light soup">
+                    <h3>Fufu and Light Soup</h3>
+                    <p>GH₵60</p>
+                </li>
+
+                <li>
+                    <img src="images/fried-rice.webp" alt="Fried rice served with chicken">
+                    <h3>Fried Rice</h3>
+                    <p>GH₵55</p>
+                </li>
+
+                <li>
+                    <img src="images/acheke.webp" alt="Acheke served with fish">
+                    <h3>Acheke</h3>
+                    <p>GH₵65</p>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Send Us an Enquiry</h2>
+
+            <form id="orderForm">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <label for="meal">Choose Your Meal</label>
+                <select id="meal" name="meal" required>
+                    <option value="">Select a meal</option>
+                    <option value="Jollof Rice">Jollof Rice</option>
+                    <option value="Waakye">Waakye</option>
+                    <option value="Banku and Tilapia">Banku and Tilapia</option>
+                    <option value="Fufu and Light Soup">Fufu and Light Soup</option>
+                    <option value="Fried Rice">Fried Rice</option>
+                    <option value="Acheke">Acheke</option>
+                </select>
+
+                <button type="submit">Send Enquiry</button>
+
+                <p id="message" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Taste of Ghana. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
